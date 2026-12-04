@@ -3,10 +3,10 @@ module github.com/lepinkainen/lurker
 go 1.27.0
 
 require (
-	github.com/charmbracelet/bubbles v1.0.0
-	github.com/charmbracelet/bubbletea v1.3.10
-	github.com/charmbracelet/lipgloss v1.1.0
-	github.com/charmbracelet/x/ansi v0.11.10
+	github.com/charmbracelet/bubbles v1.0.1
+	github.com/charmbracelet/bubbletea v1.3.11
+	github.com/charmbracelet/lipgloss v1.1.1
+	github.com/charmbracelet/x/ansi v0.12.0
 	github.com/coder/websocket v1.8.15
 	github.com/google/uuid v1.6.0
 	github.com/lrstanley/girc v1.1.3
@@ -14,7 +14,7 @@ require (
 	golang.org/x/image v0.48.0
 	golang.org/x/net v0.63.0
 	gopkg.in/yaml.v3 v3.0.1
-	modernc.org/sqlite v1.63.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
