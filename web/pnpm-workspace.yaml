@@ -3,5 +3,7 @@ allowBuilds:
 
 # chevrotain 11 (via mermaid, used only by lint-mermaid) pins lodash-es
 # 4.17.23, which has GHSA advisories fixed in 4.18.
+# es-toolkit (also via mermaid) before 1.53.1 has GHSA-mc5p-3gj7-h877.
 overrides:
+  es-toolkit: ^1.53.1
   lodash-es: ^4.18.0
