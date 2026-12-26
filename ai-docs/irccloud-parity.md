@@ -21,7 +21,7 @@ CREATE TABLE buffer_settings (
 
 Notes:
 
-- `show_presence_events` covers nick changes, joins, parts, and quits where available.
+- `show_presence_events` covers nick changes, joins, parts, quits, away/back, account/host changes, and mode changes (including ChanServ `+o`/`+v`). Kicks and topic changes always show.
 - `collapse_presence_events` is only meaningful when `show_presence_events = 1`.
 - Implement collapsed presence display only if it is straightforward. If not, create a low-priority GitHub issue and ship the rest without it.
 - `show_embeds` is one combined setting for uploaded files, external media, text snippets, Twitter/X links, Mastodon links, Bluesky links, Reddit links, etc.; do not expose separate per-embed-type toggles for now.
@@ -97,7 +97,7 @@ Ordering/behavior:
 
 When `show_presence_events` is disabled for a channel:
 
-- Hide nick/join/part/quit-style system messages in that channel’s message view.
+- Hide nick/join/part/quit/mode-style system messages in that channel’s message view.
 - Prefer leaving stored history unchanged; this is a display preference, not a logging preference.
 - Apply the setting consistently to initial history and live WebSocket messages.
 

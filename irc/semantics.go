@@ -37,12 +37,13 @@ var sysKinds = map[string]struct{}{
 	"away": {}, "back": {}, "account": {}, "chghost": {},
 }
 
-// presenceKinds is the subset of sysKinds that represent user-presence
-// changes (the events the UI collapses into "X joined / quit / changed
-// nick" runs). Mirror in web/src/messages.ts PRESENCE_KINDS.
+// presenceKinds is the subset of sysKinds the UI hides or collapses into
+// "X joined / quit / changed nick" runs: user-presence changes, plus mode
+// changes, which are mostly services opping people as they join. Mirror in
+// web/src/messages.ts PRESENCE_KINDS.
 var presenceKinds = map[string]struct{}{
 	"join": {}, "part": {}, "quit": {}, "nick": {},
-	"away": {}, "back": {}, "account": {}, "chghost": {},
+	"away": {}, "back": {}, "account": {}, "chghost": {}, "mode": {},
 }
 
 // IsPresenceKind reports whether the given event kind is a presence event

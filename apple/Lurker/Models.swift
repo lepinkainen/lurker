@@ -289,7 +289,7 @@ struct Message: Codable, Identifiable, Sendable, Hashable {
   var previews: [Preview]? = nil
 }
 
-/// Event kinds that represent user-presence changes — the rows the timeline
+/// Event kinds that represent user-presence or mode changes — the rows the timeline
 /// collapses into presence-summary runs and hides when a buffer's
 /// `show_presence_events` is off. Mirror of `irc.presenceKinds` (Go) and
 /// `PRESENCE_KINDS` (web/src/messages.ts); the shared contract fixture is
@@ -303,6 +303,7 @@ let presenceKinds: Set = [
   "back",
   "account",
   "chghost",
+  "mode",
 ]
 
 // MARK: - Member

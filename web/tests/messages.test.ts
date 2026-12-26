@@ -278,6 +278,7 @@ describe("renderActiveView", () => {
     state.buffers.set("1", buf({ id: "1", name: "#x", show_presence_events: false, collapse_presence_events: true }));
     state.messages.set("1", [
       { id: "1", buffer_id: "1", sender: "a", kind: "join", ts: "2024-05-01T10:00:00Z" },
+      { id: "3", buffer_id: "1", sender: "ChanServ", content: "+o a", kind: "mode", ts: "2024-05-01T10:00:01Z" },
       { id: "2", buffer_id: "1", sender: "alice", content: "hi", kind: "message", ts: "2024-05-01T10:01:00Z" },
     ]);
     const d = dom();

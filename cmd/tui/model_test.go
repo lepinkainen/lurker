@@ -310,7 +310,8 @@ func TestGroupAndFormatHidesAllPresenceKinds(t *testing.T) {
 		{ID: seqUUID(1), TS: "2026-07-28T10:00:00Z", Sender: "alice", Kind: "away", Target: "alice"},
 		{ID: seqUUID(2), TS: "2026-07-28T10:01:00Z", Sender: "alice", Kind: "account", Target: "alice", Content: "acct"},
 		{ID: seqUUID(3), TS: "2026-07-28T10:02:00Z", Sender: "alice", Kind: "chghost", Target: "alice", Content: "u h"},
-		{ID: seqUUID(4), TS: "2026-07-28T10:03:00Z", Sender: "dave", Kind: "privmsg", Content: "hello"},
+		{ID: seqUUID(4), TS: "2026-07-28T10:02:30Z", Sender: "ChanServ", Kind: "mode", Content: "+o alice"},
+		{ID: seqUUID(5), TS: "2026-07-28T10:03:00Z", Sender: "dave", Kind: "privmsg", Content: "hello"},
 	}
 
 	out := groupAndFormatMessages(msgs, "tester", buf)

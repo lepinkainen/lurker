@@ -6,6 +6,7 @@
     "back",
     "chghost",
     "join",
+    "mode",
     "nick",
     "part",
     "quit"

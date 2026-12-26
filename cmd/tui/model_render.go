@@ -256,7 +256,7 @@ func flushPresenceRun(run []messageDTO, ownNick string) []string {
 
 // presenceSummaryOrder mirrors the web client's PRESENCE_KINDS display
 // order for collapsed-run summaries (web/src/messages.ts).
-var presenceSummaryOrder = []string{"join", "part", "quit", "nick", "away", "back", "account", "chghost"}
+var presenceSummaryOrder = []string{"join", "part", "quit", "nick", "away", "back", "account", "chghost", "mode"}
 
 // formatPresenceSummary renders a collapsed run of presence events as one
 // summary line, matching the web client's presence-summary row. The TUI has
@@ -298,6 +298,11 @@ func presenceKindLabel(kind string, count int) string {
 			return "host changes"
 		}
 		return "host change"
+	case "mode":
+		if plural {
+			return "mode changes"
+		}
+		return "mode change"
 	}
 	if plural {
 		return kind + "s"
