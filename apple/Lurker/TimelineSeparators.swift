@@ -123,15 +123,16 @@ struct PresenceSummary: View {
   // MARK: Internal
 
   let messages: [Message]
+  let font: Font
 
   var body: some View {
     DisclosureGroup(isExpanded: $expanded) {
       ForEach(messages) { message in
-        MessageRow(message: message, buffer: nil)
+        MessageRow(message: message, buffer: nil, font: font)
       }
     } label: {
       Label(summary, systemImage: "person.2.wave.2")
-        .font(Theme.Fonts.message)
+        .font(font)
         .foregroundStyle(.secondary)
         .padding(.vertical, 3)
     }

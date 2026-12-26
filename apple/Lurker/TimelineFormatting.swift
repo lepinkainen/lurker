@@ -8,7 +8,7 @@ func isPresence(_ message: Message) -> Bool {
 }
 
 @MainActor
-func attributedBody(_ message: Message) -> AttributedString {
+func attributedBody(_ message: Message, font: Font = Theme.Fonts.message) -> AttributedString {
   var result = AttributedString()
   let segments =
     message.segments?.isEmpty == false ? message.segments! : [MircSegment(text: message.content)]
@@ -16,10 +16,10 @@ func attributedBody(_ message: Message) -> AttributedString {
   for segment in segments {
     var value = AttributedString(segment.text)
     if segment.bold == true {
-      value.font = Theme.Fonts.message.bold()
+      value.font = font.bold()
     }
     if segment.italic == true {
-      value.font = Theme.Fonts.message.italic()
+      value.font = font.italic()
     }
     if segment.underline == true {
       value.underlineStyle = .single

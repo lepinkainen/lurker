@@ -186,7 +186,7 @@ private func messageBlock(
       string: "\t\(time)\t",
       attributes: [
         .font: TimelineNSFonts.timestamp,
-        .foregroundColor: NSColor.tertiaryLabelColor,
+        .foregroundColor: NSColor.secondaryLabelColor,
         .paragraphStyle: RowStyles.message,
       ],
     )

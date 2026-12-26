@@ -209,7 +209,7 @@ private struct TimelineView: View {
                 UnreadSeparator().id(id)
 
               case .message(let message):
-                MessageRow(message: message, buffer: buffer).id(message.id)
+                MessageRow(message: message, buffer: buffer, font: timelineFont).id(message.id)
                   .onAppear {
                     if message.id == model.selectedMessages.first?.id {
                       model.loadOlderHistory()
@@ -219,7 +219,7 @@ private struct TimelineView: View {
               case .presence(let id, let messages):
                 // A collapsed presence group can be the oldest item in the
                 // buffer; without this the load-older trigger never fires.
-                PresenceSummary(messages: messages).id(id)
+                PresenceSummary(messages: messages, font: timelineFont).id(id)
                   .onAppear {
                     if messages.first?.id == model.selectedMessages.first?.id {
                       model.loadOlderHistory()
@@ -302,10 +302,23 @@ private struct TimelineView: View {
 
   private static let bottomID = "timeline-bottom"
 
+  #if os(iOS)
+  @Environment(\.horizontalSizeClass) private var horizontalSizeClass
+  #endif
+
   @Environment(AppModel.self) private var model
   // Reset per buffer by `.id(buffer.id)` at the call site.
   @State private var following = true
   @State private var latestRowVisible = true
+
+  private var timelineFont: Font {
+    #if os(iOS)
+    if horizontalSizeClass == .compact {
+      return Theme.Fonts.compactTimeline
+    }
+    #endif
+    return Theme.Fonts.message
+  }
 
   private var items: [TimelineItem] {
     timelineItems(model.selectedMessages, buffer: buffer)

@@ -9,6 +9,7 @@ struct MessageRow: View {
 
   let message: Message
   let buffer: Buffer?
+  let font: Font
 
   var body: some View {
     layout
@@ -65,7 +66,7 @@ struct MessageRow: View {
             )
             .alignmentGuide(.firstTextBaseline) { $0[.bottom] - 2 }
             Text(message.sender)
-              .font(Theme.Fonts.nick.weight(message.isSelf == true ? .bold : .semibold))
+              .font(font.weight(message.isSelf == true ? .bold : .semibold))
               .foregroundStyle(message.isSelf == true ? Color.lurkerTimelineText : nickPaletteColor(message.senderColor))
               .lineLimit(1)
               .truncationMode(.tail)
@@ -82,7 +83,7 @@ struct MessageRow: View {
   private var timestamp: some View {
     Text(displayTime(message.ts))
       .font(Theme.Fonts.timestamp)
-      .foregroundStyle(.tertiary)
+      .foregroundStyle(.secondary)
       .accessibilityHidden(true)
   }
 
@@ -94,14 +95,14 @@ struct MessageRow: View {
 
   private var systemBody: some View {
     Text(systemText)
-      .font(Theme.Fonts.message)
+      .font(font)
       .foregroundStyle(.secondary)
       .textSelection(.enabled)
   }
 
   private var messageBody: some View {
-    Text(attributedBody(message))
-      .font(Theme.Fonts.message)
+    Text(attributedBody(message, font: font))
+      .font(font)
       .foregroundStyle(message.displayKind == "action" ? Color.purple : Color.lurkerTimelineText)
       .textSelection(.enabled)
   }

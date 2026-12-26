@@ -27,6 +27,7 @@ enum Theme {
     /// Monospaced message/content text: message bodies, system-event text,
     /// the composer's live input, and autocomplete emoji/argument text.
     static let message = Font.body.monospaced()
+    static let compactTimeline = Font.subheadline.monospaced()
 
     /// Small monospaced-digit timestamp shown in the message row's fixed
     /// gutter.
