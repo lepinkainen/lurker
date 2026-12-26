@@ -110,4 +110,4 @@ These come from the 2026-09-28 review of the frame-change repin:
 - `ai-docs/keyboard-shortcuts.md` — Esc overlay priority
 - `ai-docs/apple.md` — timeline architecture (`TimelineCoordinator`, `MacTimelineContainer`)
 - `ai-docs/apple-pitfalls.md` — unread bar inset versus follow intent
-- `apple/Lurker/TimelineTextView.swift`, `apple/Lurker/ConversationView.swift`
+- `apple/Lurker/Features/Timeline/TimelineTextView.swift`, `apple/Lurker/Features/Conversation/ConversationView.swift`

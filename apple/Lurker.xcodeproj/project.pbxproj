@@ -7,57 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		A10000000000000000000001 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000001 /* AppModel.swift */; };
-		A10000000000000000000002 /* ChannelSwitcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000002 /* ChannelSwitcher.swift */; };
-		A10000000000000000000003 /* ConversationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000003 /* ConversationView.swift */; };
-		A10000000000000000000004 /* EndpointPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000004 /* EndpointPolicy.swift */; };
-		A10000000000000000000005 /* FixtureTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000005 /* FixtureTransport.swift */; };
-		A10000000000000000000006 /* LurkerAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000006 /* LurkerAPI.swift */; };
-		A10000000000000000000007 /* LurkerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000007 /* LurkerApp.swift */; };
-		A10000000000000000000008 /* MembersInspector.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000008 /* MembersInspector.swift */; };
-		A10000000000000000000009 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000009 /* Models.swift */; };
-		A1000000000000000000000A /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000A /* NotificationManager.swift */; };
-		A1000000000000000000000B /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000B /* RootView.swift */; };
-		A1000000000000000000000C /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000C /* SettingsView.swift */; };
-		A1000000000000000000000D /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000D /* SidebarView.swift */; };
-		A1000000000000000000000E /* SlashCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000E /* SlashCommands.swift */; };
-		A1000000000000000000000F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000011 /* Assets.xcassets */; };
-		A10000000000000000000010 /* Platform.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000012 /* Platform.swift */; };
-		A10000000000000000000011 /* ChannelListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000013 /* ChannelListView.swift */; };
-		A10000000000000000000012 /* ComposerAutocomplete.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000014 /* ComposerAutocomplete.swift */; };
-		A10000000000000000000013 /* InputHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000015 /* InputHistory.swift */; };
-		A10000000000000000000014 /* ComposerPopupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000016 /* ComposerPopupView.swift */; };
 		A10000000000000000000015 /* emoji-map.json in Resources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000017 /* emoji-map.json */; };
-		A10000000000000000000016 /* NickAvatar.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000018 /* NickAvatar.swift */; };
-		A10000000000000000000017 /* CachedAsyncImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000019 /* CachedAsyncImage.swift */; };
-		A10000000000000000000018 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001A /* Theme.swift */; };
-		A10000000000000000000019 /* TimelineTextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001B /* TimelineTextView.swift */; };
-		A1000000000000000000001A /* TimelineSeparators.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001C /* TimelineSeparators.swift */; };
-		A1000000000000000000001B /* MessageRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001D /* MessageRow.swift */; };
-		A1000000000000000000001C /* ComposerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001E /* ComposerView.swift */; };
-		A1000000000000000000001D /* TimelineFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000001F /* TimelineFormatting.swift */; };
-		A1000000000000000000001E /* TimelineNSViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000020 /* TimelineNSViews.swift */; };
-		A1000000000000000000001F /* TimelineBlockRendering.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000021 /* TimelineBlockRendering.swift */; };
-		A10000000000000000000020 /* PreviewTextAttachment.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000022 /* PreviewTextAttachment.swift */; };
-		A10000000000000000000021 /* AppModel+Fixtures.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000023 /* AppModel+Fixtures.swift */; };
-		A10000000000000000000022 /* AppModel+Sidebar.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000024 /* AppModel+Sidebar.swift */; };
-		A10000000000000000000023 /* AppModel+Events.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000025 /* AppModel+Events.swift */; };
-		A10000000000000000000024 /* AppModel+Connection.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000026 /* AppModel+Connection.swift */; };
-		A10000000000000000000025 /* TimelineDiff.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000027 /* TimelineDiff.swift */; };
-		A10000000000000000000026 /* TimelineAvatarImages.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000028 /* TimelineAvatarImages.swift */; };
-		A10000000000000000000027 /* MacComposerTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000029 /* MacComposerTextField.swift */; };
-		A10000000000000000000028 /* HistorySearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000002A /* HistorySearchView.swift */; };
-		A10000000000000000000029 /* HistorySearchModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000002B /* HistorySearchModel.swift */; };
-		A20000000000000000000001 /* EndpointPolicyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000001 /* EndpointPolicyTests.swift */; };
-		A20000000000000000000002 /* SlashCommandsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000002 /* SlashCommandsTests.swift */; };
-		A20000000000000000000003 /* WireModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000003 /* WireModelTests.swift */; };
-		A20000000000000000000004 /* AppModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000004 /* AppModelTests.swift */; };
-		A20000000000000000000005 /* ComposerAutocompleteTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000005 /* ComposerAutocompleteTests.swift */; };
-		A20000000000000000000006 /* InputHistoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000006 /* InputHistoryTests.swift */; };
-		A20000000000000000000007 /* ImageEncodingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000007 /* ImageEncodingTests.swift */; };
-		A20000000000000000000008 /* TimelineTextViewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000008 /* TimelineTextViewTests.swift */; };
-		A20000000000000000000009 /* ConcurrencyRegressionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000009 /* ConcurrencyRegressionTests.swift */; };
-		A30000000000000000000001 /* LurkerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30000000000000000000001 /* LurkerUITests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -78,63 +28,42 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		B10000000000000000000001 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
-		B10000000000000000000002 /* ChannelSwitcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChannelSwitcher.swift; sourceTree = "<group>"; };
-		B10000000000000000000003 /* ConversationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationView.swift; sourceTree = "<group>"; };
-		B10000000000000000000004 /* EndpointPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EndpointPolicy.swift; sourceTree = "<group>"; };
-		B10000000000000000000005 /* FixtureTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FixtureTransport.swift; sourceTree = "<group>"; };
-		B10000000000000000000006 /* LurkerAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LurkerAPI.swift; sourceTree = "<group>"; };
-		B10000000000000000000007 /* LurkerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LurkerApp.swift; sourceTree = "<group>"; };
-		B10000000000000000000008 /* MembersInspector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MembersInspector.swift; sourceTree = "<group>"; };
-		B10000000000000000000009 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
-		B1000000000000000000000A /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
-		B1000000000000000000000B /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
-		B1000000000000000000000C /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
-		B1000000000000000000000D /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
-		B1000000000000000000000E /* SlashCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlashCommands.swift; sourceTree = "<group>"; };
-		B1000000000000000000000F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		B10000000000000000000010 /* Lurker.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Lurker.entitlements; sourceTree = "<group>"; };
-		B10000000000000000000011 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		B10000000000000000000012 /* Platform.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Platform.swift; sourceTree = "<group>"; };
-		B10000000000000000000013 /* ChannelListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChannelListView.swift; sourceTree = "<group>"; };
-		B10000000000000000000014 /* ComposerAutocomplete.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComposerAutocomplete.swift; sourceTree = "<group>"; };
-		B10000000000000000000015 /* InputHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputHistory.swift; sourceTree = "<group>"; };
-		B10000000000000000000016 /* ComposerPopupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComposerPopupView.swift; sourceTree = "<group>"; };
-		B10000000000000000000017 /* emoji-map.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = "emoji-map.json"; path = "../../web/src/emoji-map.json"; sourceTree = "<group>"; };
-		B10000000000000000000018 /* NickAvatar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NickAvatar.swift; sourceTree = "<group>"; };
-		B10000000000000000000019 /* CachedAsyncImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CachedAsyncImage.swift; sourceTree = "<group>"; };
-		B1000000000000000000001A /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
-		B1000000000000000000001B /* TimelineTextView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineTextView.swift; sourceTree = "<group>"; };
-		B1000000000000000000001C /* TimelineSeparators.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineSeparators.swift; sourceTree = "<group>"; };
-		B1000000000000000000001D /* MessageRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageRow.swift; sourceTree = "<group>"; };
-		B1000000000000000000001E /* ComposerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComposerView.swift; sourceTree = "<group>"; };
-		B1000000000000000000001F /* TimelineFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineFormatting.swift; sourceTree = "<group>"; };
-		B10000000000000000000020 /* TimelineNSViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineNSViews.swift; sourceTree = "<group>"; };
-		B10000000000000000000021 /* TimelineBlockRendering.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineBlockRendering.swift; sourceTree = "<group>"; };
-		B10000000000000000000022 /* PreviewTextAttachment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewTextAttachment.swift; sourceTree = "<group>"; };
-		B10000000000000000000023 /* AppModel+Fixtures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppModel+Fixtures.swift"; sourceTree = "<group>"; };
-		B10000000000000000000024 /* AppModel+Sidebar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppModel+Sidebar.swift"; sourceTree = "<group>"; };
-		B10000000000000000000025 /* AppModel+Events.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppModel+Events.swift"; sourceTree = "<group>"; };
-		B10000000000000000000026 /* AppModel+Connection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppModel+Connection.swift"; sourceTree = "<group>"; };
-		B10000000000000000000027 /* TimelineDiff.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineDiff.swift; sourceTree = "<group>"; };
-		B10000000000000000000028 /* TimelineAvatarImages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineAvatarImages.swift; sourceTree = "<group>"; };
-		B10000000000000000000029 /* MacComposerTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacComposerTextField.swift; sourceTree = "<group>"; };
-		B1000000000000000000002A /* HistorySearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistorySearchView.swift; sourceTree = "<group>"; };
-		B1000000000000000000002B /* HistorySearchModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistorySearchModel.swift; sourceTree = "<group>"; };
-		B20000000000000000000001 /* EndpointPolicyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EndpointPolicyTests.swift; sourceTree = "<group>"; };
-		B20000000000000000000002 /* SlashCommandsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlashCommandsTests.swift; sourceTree = "<group>"; };
-		B20000000000000000000003 /* WireModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WireModelTests.swift; sourceTree = "<group>"; };
-		B20000000000000000000004 /* AppModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModelTests.swift; sourceTree = "<group>"; };
-		B20000000000000000000005 /* ComposerAutocompleteTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComposerAutocompleteTests.swift; sourceTree = "<group>"; };
-		B20000000000000000000006 /* InputHistoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputHistoryTests.swift; sourceTree = "<group>"; };
-		B20000000000000000000007 /* ImageEncodingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageEncodingTests.swift; sourceTree = "<group>"; };
-		B20000000000000000000008 /* TimelineTextViewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineTextViewTests.swift; sourceTree = "<group>"; };
-		B20000000000000000000009 /* ConcurrencyRegressionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcurrencyRegressionTests.swift; sourceTree = "<group>"; };
-		B30000000000000000000001 /* LurkerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LurkerUITests.swift; sourceTree = "<group>"; };
+		B10000000000000000000017 /* emoji-map.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = "emoji-map.json"; path = "../web/src/emoji-map.json"; sourceTree = "<group>"; };
 		B40000000000000000000001 /* Lurker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Lurker.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B40000000000000000000002 /* LurkerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LurkerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		B40000000000000000000003 /* LurkerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LurkerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		F50000000000000000000001 /* Exceptions for Lurker */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = D10000000000000000000001 /* Lurker */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		F10000000000000000000001 /* Lurker */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F50000000000000000000001 /* Exceptions for Lurker */,
+			);
+			path = Lurker;
+			sourceTree = "<group>";
+		};
+		F20000000000000000000001 /* LurkerTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LurkerTests;
+			sourceTree = "<group>";
+		};
+		F30000000000000000000001 /* LurkerUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LurkerUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		E10000000000000000000001 /* Frameworks */ = {
@@ -167,82 +96,9 @@
 				F10000000000000000000001 /* Lurker */,
 				F20000000000000000000001 /* LurkerTests */,
 				F30000000000000000000001 /* LurkerUITests */,
+				B10000000000000000000017 /* emoji-map.json */,
 				F40000000000000000000001 /* Products */,
 			);
-			sourceTree = "<group>";
-		};
-		F10000000000000000000001 /* Lurker */ = {
-			isa = PBXGroup;
-			children = (
-				B10000000000000000000001 /* AppModel.swift */,
-				B10000000000000000000019 /* CachedAsyncImage.swift */,
-				B10000000000000000000013 /* ChannelListView.swift */,
-				B10000000000000000000002 /* ChannelSwitcher.swift */,
-				B10000000000000000000014 /* ComposerAutocomplete.swift */,
-				B10000000000000000000016 /* ComposerPopupView.swift */,
-				B10000000000000000000003 /* ConversationView.swift */,
-				B10000000000000000000015 /* InputHistory.swift */,
-				B10000000000000000000004 /* EndpointPolicy.swift */,
-				B10000000000000000000005 /* FixtureTransport.swift */,
-				B10000000000000000000006 /* LurkerAPI.swift */,
-				B10000000000000000000007 /* LurkerApp.swift */,
-				B10000000000000000000008 /* MembersInspector.swift */,
-				B10000000000000000000009 /* Models.swift */,
-				B10000000000000000000018 /* NickAvatar.swift */,
-				B1000000000000000000000A /* NotificationManager.swift */,
-				B10000000000000000000012 /* Platform.swift */,
-				B1000000000000000000000B /* RootView.swift */,
-				B1000000000000000000000C /* SettingsView.swift */,
-				B1000000000000000000000D /* SidebarView.swift */,
-				B1000000000000000000000E /* SlashCommands.swift */,
-				B1000000000000000000001A /* Theme.swift */,
-				B1000000000000000000001B /* TimelineTextView.swift */,
-				B10000000000000000000024 /* AppModel+Sidebar.swift */,
-				B10000000000000000000025 /* AppModel+Events.swift */,
-				B10000000000000000000026 /* AppModel+Connection.swift */,
-				B10000000000000000000027 /* TimelineDiff.swift */,
-				B10000000000000000000028 /* TimelineAvatarImages.swift */,
-				B10000000000000000000029 /* MacComposerTextField.swift */,
-				B1000000000000000000002A /* HistorySearchView.swift */,
-				B1000000000000000000002B /* HistorySearchModel.swift */,
-				B10000000000000000000023 /* AppModel+Fixtures.swift */,
-				B10000000000000000000022 /* PreviewTextAttachment.swift */,
-				B10000000000000000000021 /* TimelineBlockRendering.swift */,
-				B10000000000000000000020 /* TimelineNSViews.swift */,
-				B1000000000000000000001F /* TimelineFormatting.swift */,
-				B1000000000000000000001E /* ComposerView.swift */,
-				B1000000000000000000001D /* MessageRow.swift */,
-				B1000000000000000000001C /* TimelineSeparators.swift */,
-				B1000000000000000000000F /* Info.plist */,
-				B10000000000000000000010 /* Lurker.entitlements */,
-				B10000000000000000000011 /* Assets.xcassets */,
-				B10000000000000000000017 /* emoji-map.json */,
-			);
-			path = Lurker;
-			sourceTree = "<group>";
-		};
-		F20000000000000000000001 /* LurkerTests */ = {
-			isa = PBXGroup;
-			children = (
-				B20000000000000000000001 /* EndpointPolicyTests.swift */,
-				B20000000000000000000002 /* SlashCommandsTests.swift */,
-				B20000000000000000000003 /* WireModelTests.swift */,
-				B20000000000000000000004 /* AppModelTests.swift */,
-				B20000000000000000000009 /* ConcurrencyRegressionTests.swift */,
-				B20000000000000000000005 /* ComposerAutocompleteTests.swift */,
-				B20000000000000000000006 /* InputHistoryTests.swift */,
-				B20000000000000000000007 /* ImageEncodingTests.swift */,
-				B20000000000000000000008 /* TimelineTextViewTests.swift */,
-			);
-			path = LurkerTests;
-			sourceTree = "<group>";
-		};
-		F30000000000000000000001 /* LurkerUITests */ = {
-			isa = PBXGroup;
-			children = (
-				B30000000000000000000001 /* LurkerUITests.swift */,
-			);
-			path = LurkerUITests;
 			sourceTree = "<group>";
 		};
 		F40000000000000000000001 /* Products */ = {
@@ -270,6 +126,9 @@
 			);
 			dependencies = (
 			);
+			fileSystemSynchronizedGroups = (
+				F10000000000000000000001 /* Lurker */,
+			);
 			name = Lurker;
 			productName = Lurker;
 			productReference = B40000000000000000000001 /* Lurker.app */;
@@ -288,6 +147,9 @@
 			dependencies = (
 				C20000000000000000000002 /* PBXTargetDependency */,
 			);
+			fileSystemSynchronizedGroups = (
+				F20000000000000000000001 /* LurkerTests */,
+			);
 			name = LurkerTests;
 			productName = LurkerTests;
 			productReference = B40000000000000000000002 /* LurkerTests.xctest */;
@@ -305,6 +167,9 @@
 			);
 			dependencies = (
 				C30000000000000000000002 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F30000000000000000000001 /* LurkerUITests */,
 			);
 			name = LurkerUITests;
 			productName = LurkerUITests;
@@ -359,7 +224,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A1000000000000000000000F /* Assets.xcassets in Resources */,
 				A10000000000000000000015 /* emoji-map.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -385,45 +249,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A10000000000000000000001 /* AppModel.swift in Sources */,
-				A10000000000000000000002 /* ChannelSwitcher.swift in Sources */,
-				A10000000000000000000003 /* ConversationView.swift in Sources */,
-				A10000000000000000000004 /* EndpointPolicy.swift in Sources */,
-				A10000000000000000000005 /* FixtureTransport.swift in Sources */,
-				A10000000000000000000006 /* LurkerAPI.swift in Sources */,
-				A10000000000000000000007 /* LurkerApp.swift in Sources */,
-				A10000000000000000000008 /* MembersInspector.swift in Sources */,
-				A10000000000000000000009 /* Models.swift in Sources */,
-				A1000000000000000000000A /* NotificationManager.swift in Sources */,
-				A1000000000000000000000B /* RootView.swift in Sources */,
-				A1000000000000000000000C /* SettingsView.swift in Sources */,
-				A1000000000000000000000D /* SidebarView.swift in Sources */,
-				A1000000000000000000000E /* SlashCommands.swift in Sources */,
-				A10000000000000000000010 /* Platform.swift in Sources */,
-				A10000000000000000000011 /* ChannelListView.swift in Sources */,
-				A10000000000000000000012 /* ComposerAutocomplete.swift in Sources */,
-				A10000000000000000000013 /* InputHistory.swift in Sources */,
-				A10000000000000000000014 /* ComposerPopupView.swift in Sources */,
-				A10000000000000000000016 /* NickAvatar.swift in Sources */,
-				A10000000000000000000017 /* CachedAsyncImage.swift in Sources */,
-				A10000000000000000000022 /* AppModel+Sidebar.swift in Sources */,
-				A10000000000000000000023 /* AppModel+Events.swift in Sources */,
-				A10000000000000000000024 /* AppModel+Connection.swift in Sources */,
-				A10000000000000000000025 /* TimelineDiff.swift in Sources */,
-				A10000000000000000000026 /* TimelineAvatarImages.swift in Sources */,
-				A10000000000000000000027 /* MacComposerTextField.swift in Sources */,
-				A10000000000000000000028 /* HistorySearchView.swift in Sources */,
-				A10000000000000000000029 /* HistorySearchModel.swift in Sources */,
-				A10000000000000000000018 /* Theme.swift in Sources */,
-				A10000000000000000000019 /* TimelineTextView.swift in Sources */,
-				A1000000000000000000001A /* TimelineSeparators.swift in Sources */,
-				A1000000000000000000001B /* MessageRow.swift in Sources */,
-				A1000000000000000000001C /* ComposerView.swift in Sources */,
-				A1000000000000000000001D /* TimelineFormatting.swift in Sources */,
-				A1000000000000000000001E /* TimelineNSViews.swift in Sources */,
-				A1000000000000000000001F /* TimelineBlockRendering.swift in Sources */,
-				A10000000000000000000020 /* PreviewTextAttachment.swift in Sources */,
-				A10000000000000000000021 /* AppModel+Fixtures.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -431,15 +256,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A20000000000000000000001 /* EndpointPolicyTests.swift in Sources */,
-				A20000000000000000000002 /* SlashCommandsTests.swift in Sources */,
-				A20000000000000000000003 /* WireModelTests.swift in Sources */,
-				A20000000000000000000004 /* AppModelTests.swift in Sources */,
-				A20000000000000000000005 /* ComposerAutocompleteTests.swift in Sources */,
-				A20000000000000000000006 /* InputHistoryTests.swift in Sources */,
-				A20000000000000000000007 /* ImageEncodingTests.swift in Sources */,
-				A20000000000000000000008 /* TimelineTextViewTests.swift in Sources */,
-				A20000000000000000000009 /* ConcurrencyRegressionTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -447,7 +263,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A30000000000000000000001 /* LurkerUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

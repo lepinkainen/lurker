@@ -109,14 +109,14 @@ These proposals target server code and its tests. Theme loading belongs here eve
 
 ### Native Apple client
 
-- [ ] `native` Apple sidebar drag-and-drop stack — `SidebarDropDelegate`, drag-cancel detection polling `NSEvent.pressedMouseButtons` every 250ms, hand-rolled `SidebarOrdering.moving`, six near-identical drag predicates, three near-identical `commitXDrop`. Replace with `List` + `.onMove`, or `.draggable`/`.dropDestination` + `Transferable`; `Array.move(fromOffsets:toOffset:)` is stdlib. `apple/Lurker/SidebarView.swift:6-548`. ~400 lines incl 16 test cases.
+- [ ] `native` Apple sidebar drag-and-drop stack — `SidebarDropDelegate`, drag-cancel detection polling `NSEvent.pressedMouseButtons` every 250ms, hand-rolled `SidebarOrdering.moving`, six near-identical drag predicates, three near-identical `commitXDrop`. Replace with `List` + `.onMove`, or `.draggable`/`.dropDestination` + `Transferable`; `Array.move(fromOffsets:toOffset:)` is stdlib. `apple/Lurker/Features/Sidebar/SidebarView.swift:6-548`. ~400 lines incl 16 test cases.
 - [ ] `shrink` Apple misc: `command→send`, `previewImageURL`/`inlineImageURL`→`normalizedImageURL`, `isPresence`, `SidebarBufferGroups.all`, `EmojiCatalog` struct for one dict, `CachedAsyncImage` third generic (one user), `AnyShapeStyle` triple-wrap → `HierarchicalShapeStyle`, `nickHues` 48-element table → `i%48*7.5`, dead `ISO8601DateFormatter` fallback in `parseTimestamp`, `FixtureTransport.buildFullMessages` 10 templates → 3, `NetworkHeaderRow` duplicate action params + TODO menu, write-only `ClientCommand.before/.limit/.reqID` correlation channel, `toggleSidebar()` (unreferenced; `SidebarCommands()` covers it), `ChannelSwitcher.results` subsumed filter clauses, `ComposerPopupHeightKey` PreferenceKey → `.onGeometryChange`. ~180
-- [ ] `shrink` Apple `Network`/`Buffer` hand-written `CodingKeys` + memberwise inits — byte-identical to synthesized; move `init(from:)` to an extension and synthesis returns. `apple/Lurker/Models.swift:39-69,119-165`. ~80 lines.
-- [ ] `delete` Apple `AppModel.previewSidebar()` — 70-line fixture feeding one `#Preview`; `FixtureTransport.snapshot()` already covers it. `apple/Lurker/AppModel.swift:1037-1106`. ~75 lines.
-- [ ] `native` Apple `LurkerCodingKey` + `WireKeyTransform` — reimplements snake_case; Foundation ships `.convertFromSnakeCase`/`.convertToSnakeCase`; rename 10 props `bufferID`→`bufferId`. `apple/Lurker/Models.swift:483-556`. ~55 lines.
-- [ ] `delete` Apple `SidebarBufferOccurrence` wrapper — carries no data, only a composite ForEach id; `ForEach(buffers, id: \.id)`. `apple/Lurker/SidebarView.swift:40-57`. ~45
+- [ ] `shrink` Apple `Network`/`Buffer` hand-written `CodingKeys` + memberwise inits — byte-identical to synthesized; move `init(from:)` to an extension and synthesis returns. `apple/Lurker/Networking/Models.swift:39-69,119-165`. ~80 lines.
+- [ ] `delete` Apple `AppModel.previewSidebar()` — 70-line fixture feeding one `#Preview`; `FixtureTransport.snapshot()` already covers it. `apple/Lurker/App/State/AppModel.swift:1037-1106`. ~75 lines.
+- [ ] `native` Apple `LurkerCodingKey` + `WireKeyTransform` — reimplements snake_case; Foundation ships `.convertFromSnakeCase`/`.convertToSnakeCase`; rename 10 props `bufferID`→`bufferId`. `apple/Lurker/Networking/Models.swift:483-556`. ~55 lines.
+- [ ] `delete` Apple `SidebarBufferOccurrence` wrapper — carries no data, only a composite ForEach id; `ForEach(buffers, id: \.id)`. `apple/Lurker/Features/Sidebar/SidebarView.swift:40-57`. ~45
 - [ ] `yagni` Apple `HistoryStubTransport` — 9 of 11 `LurkerTransport` methods `throw Unsupported()`; add cursor recording to `FixtureTransport` instead. `apple/LurkerTests/AppModelTests.swift:1141-1178`. ~38 lines.
-- [ ] `shrink` Apple `LurkerAPI` 4× repeated POST-JSON-decode → one generic `post<B,T>`; collapse `get`→`request`→`requestJSON` chain. `apple/Lurker/LurkerAPI.swift:120-151,276-296`. ~30
+- [ ] `shrink` Apple `LurkerAPI` 4× repeated POST-JSON-decode → one generic `post<B,T>`; collapse `get`→`request`→`requestJSON` chain. `apple/Lurker/Networking/LurkerAPI.swift:120-151,276-296`. ~30
 
 ### Terminal client
 

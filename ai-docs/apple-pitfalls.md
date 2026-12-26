@@ -137,7 +137,7 @@ feeding a `PreferenceKey`, then position with `.offset(y: -(height + gap))`,
 gated by `.opacity(height > 0 ? 1 : 0)` to hide the pre-measurement frame
 (otherwise there's a one-frame flash at the wrong position before the height
 is known). See `ComposerPopupHeightKey` and its consumer in
-`apple/Lurker/ComposerView.swift`.
+`apple/Lurker/Features/Composer/ComposerView.swift`.
 
 **Verify.** XCUITest: log the popup element's `.frame` against the composer's
 and the window's frames and assert the popup's `maxY` is at or above the
@@ -209,8 +209,8 @@ anchor (`AppModel.historyAnchor`, always the first *rendered* item —
 message, day separator, or presence-summary id — for whichever timeline
 shape is currently in effect). Only the anchor is passed to
 `proxy.scrollTo`. See `AppModel.historyAnchor` / `loadOlderHistory()` in
-`apple/Lurker/AppModel.swift` and the `onChange(of: model.historyAnchor)`
-handler in `TimelineView` (`apple/Lurker/ConversationView.swift`).
+`apple/Lurker/App/State/AppModel.swift` and the `onChange(of: model.historyAnchor)`
+handler in `TimelineView` (`apple/Lurker/Features/Conversation/ConversationView.swift`).
 
 The anchor also has to survive a buffer switch mid-fetch: switching away and
 back before a `loadOlderHistory()` fetch resolves must not let that fetch set
@@ -239,7 +239,7 @@ lifetime via `.task`. In a `LazyVStack` timeline, a row scrolling off-screen
 tears down and recreates views constantly, cancelling in-flight downloads
 before they complete.
 
-**Fix.** `ImageCache` (`apple/Lurker/CachedAsyncImage.swift`) owns the fetch
+**Fix.** `ImageCache` (`apple/Lurker/Shared/CachedAsyncImage.swift`) owns the fetch
 `Task` itself rather than letting the view own it: concurrent requests for
 the same URL share one in-flight task, and a cancelled *caller* await (the
 view disappearing) does not cancel the underlying `URLSession` download — it
@@ -266,7 +266,7 @@ combined identity space breaks that.
 concern. A buffer that is legitimately supposed to show up twice needs two
 different ids — one per place it's drawn — not one id reused twice.
 
-**Fix.** `SidebarBufferOccurrence` (`apple/Lurker/SidebarView.swift`) wraps a
+**Fix.** `SidebarBufferOccurrence` (`apple/Lurker/Features/Sidebar/SidebarView.swift`) wraps a
 `Buffer` with a `Placement` (`.pinned` or `.network(UUID)`) and derives its
 `id` from the composite of placement + buffer id. All four sidebar `ForEach`
 loops (pinned channels, network channels, queries, archived buffers) map
@@ -291,7 +291,7 @@ Alt-tab, Mission Control, and Spaces switches routinely leave a window
 "active" from `scenePhase`'s point of view while the app itself was
 backgrounded and its socket may have died.
 
-**Fix.** `RootView` (`apple/Lurker/RootView.swift`) observes
+**Fix.** `RootView` (`apple/Lurker/App/RootView.swift`) observes
 `NSApplication.didBecomeActiveNotification` /
 `didResignActiveNotification` and `NSWorkspace.didWakeNotification` directly
 via `.onReceive`, alongside (not instead of) the cross-platform `scenePhase`
@@ -318,7 +318,7 @@ press, not just chorded ones.
 **Fix.** Guard on intersection with the actual chord modifiers instead of
 emptiness: `press.modifiers.intersection([.command, .option, .control,
 .shift]).isEmpty`. See the `.onKeyPress(keys: [.upArrow, .downArrow])`
-handler in `apple/Lurker/ComposerView.swift` — modified arrows (⌥↑ etc.)
+handler in `apple/Lurker/Features/Composer/ComposerView.swift` — modified arrows (⌥↑ etc.)
 are reserved for menu-bar shortcuts and still correctly fall through when
 this guard is non-empty.
 

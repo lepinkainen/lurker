@@ -33,7 +33,18 @@ Network administration and theme selection remain web-only for now.
 
 The UI follows the web client's information hierarchy, not its CSS. It uses system appearance, materials, controls, typography, split views, settings, menus, notifications, and accessibility behavior so it remains a native application on each platform.
 
-Source organization:
+### Source organization
+
+Xcode synchronizes `Lurker/`, `LurkerTests/`, and `LurkerUITests/` with their respective targets. Add or move Swift files on disk within the appropriate folder. Xcode discovers them automatically. `Info.plist` is excluded from automatic resource copying because the build processes it separately. The shared `web/src/emoji-map.json` lives outside these folders and needs an explicit resource reference.
+
+Within `apple/Lurker/`:
+
+- `App/` contains the entry point and root view. `App/State/` holds `AppModel` and its runtime extensions.
+- `Features/` groups code by Sidebar, Conversation, Timeline, Composer, Search, and Settings. Keep feature-specific models, helpers, and platform adapters alongside their views.
+- `Networking/` contains the API client, endpoint policy, and wire models. `Services/` contains system integrations such as notifications.
+- `Shared/` holds components and platform utilities used by several features. `Fixtures/` holds preview state and the UI test transport.
+
+Key responsibilities:
 
 - `AppModel.swift` owns observable state, initialization, selection, and composer/history actions. Extensions in `AppModel+Connection.swift`, `AppModel+Events.swift`, `AppModel+Sidebar.swift`, and `AppModel+Fixtures.swift` hold connection handling, server-event application, sidebar ordering/navigation, and preview fixtures. Stored properties stay in the core class; helpers shared across files have internal access.
 - `ConversationView.swift` composes the conversation and derives timeline items. `ComposerView.swift`, `MessageRow.swift`, and `TimelineSeparators.swift` contain the corresponding views; `TimelineFormatting.swift` holds shared formatting helpers.

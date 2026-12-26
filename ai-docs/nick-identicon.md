@@ -11,7 +11,7 @@ this doc, not by reading another client's source.
 Conforming implementations:
 
 - Web: `web/src/nick.ts` (`nickAvatar`), `web/src/format.ts` (`nickHue`, `nickColor`)
-- Apple (macOS/iOS): `apple/Lurker/NickAvatar.swift`
+- Apple (macOS/iOS): `apple/Lurker/Shared/NickAvatar.swift`
 
 ## Bots are exempt
 
