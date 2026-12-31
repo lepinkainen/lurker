@@ -152,9 +152,10 @@ open build/DerivedData/Build/Products/Debug/Lurker.app
 For iOS, open `apple/Lurker.xcodeproj` in Xcode, pick the **Lurker** scheme with an iPhone/iPad Simulator destination, and build (a free Apple ID team is fine for the simulator). Point Settings at your bouncer URL — localhost for the simulator, your Tailnet MagicDNS name on a real device.
 
 The app icon PNGs in `apple/Lurker/Assets.xcassets/AppIcon.appiconset/` are committed and used as-is by the build. They are generated from `web/public/favicon.svg` — see
-[Icons come from one SVG](frontend.md#icons-come-from-one-svg). `task build-apple` depends on
-`task apple-icon`, so a change to the SVG regenerates them on the next build; run `task apple-icon`
-directly to refresh them without building (requires `rsvg-convert` — `brew install librsvg`).
+[Icons come from one SVG](frontend.md#icons-come-from-one-svg). No build task renders icons: after
+editing the SVG, run `task icons` (or `task apple-icon` for this set only) and commit the updated
+images with it. The tasks run `rsvg-convert` and ImageMagick
+through mise; `mise install` provides both.
 
 Run checks:
 

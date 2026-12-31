@@ -22,16 +22,12 @@ svg="$project_root/web/public/favicon.svg"
 bg='#0f1923'
 
 if ! command -v rsvg-convert >/dev/null 2>&1; then
-  printf 'rsvg-convert not found. Install librsvg (brew install librsvg, dnf install librsvg2-tools, apt install librsvg2-bin)\n' >&2
+  printf 'rsvg-convert not found. Run mise install, then task icons\n' >&2
   exit 1
 fi
 
-if command -v magick >/dev/null 2>&1; then
-  magick_cmd=magick
-elif command -v convert >/dev/null 2>&1; then
-  magick_cmd=convert
-else
-  printf 'ImageMagick not found. Install it (brew install imagemagick, dnf install ImageMagick, apt install imagemagick)\n' >&2
+if ! command -v magick >/dev/null 2>&1; then
+  printf 'magick not found. Run mise install, then task icons\n' >&2
   exit 1
 fi
 
@@ -54,7 +50,7 @@ render_inset() {
   ri_inner=$2
   ri_out=$3
   render "$ri_inner" "$tmpdir/inner.png"
-  "$magick_cmd" -size "${ri_canvas}x${ri_canvas}" "xc:$bg" "$tmpdir/inner.png" \
+  magick -size "${ri_canvas}x${ri_canvas}" "xc:$bg" "$tmpdir/inner.png" \
     -gravity center -composite -alpha remove -alpha off \
     -define png:exclude-chunks=date,time "$ri_out"
 }
@@ -80,7 +76,7 @@ gen_desktop() {
   # this repo does not ship, but it is listed in tauri.conf.json so keep it in
   # step rather than leaving a stale icon behind a format nobody looks at.
   render 1024 "$tmpdir/master.png"
-  "$magick_cmd" "$tmpdir/master.png" \
+  magick "$tmpdir/master.png" \
     -define icon:auto-resize=256,128,64,48,32,16 "$desk_dir/icon.ico"
   # icon.icns is deliberately NOT generated: ImageMagick's ICNS writer is
   # non-deterministic and emits different bytes every run, so regenerating it

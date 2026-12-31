@@ -7,7 +7,7 @@ source_svg="$project_root/web/public/favicon.svg"
 iconset="$project_root/apple/Lurker/Assets.xcassets/AppIcon.appiconset"
 
 if ! command -v rsvg-convert >/dev/null 2>&1; then
-  printf 'rsvg-convert not found. Install it with: brew install librsvg\n' >&2
+  printf 'rsvg-convert not found. Run mise install, then task apple-icon\n' >&2
   exit 1
 fi
 

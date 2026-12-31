@@ -175,7 +175,7 @@ tasks:
       - web/public/icon-maskable-512.png
       - web/public/apple-touch-icon.png
     cmds:
-      - ./scripts/gen-icons.sh web
+      - mise exec -- ./scripts/gen-icons.sh web
 
   icons-desktop:
     desc: Regenerate the Tauri desktop icon set from web/public/favicon.svg
@@ -190,7 +190,7 @@ tasks:
       - desktop/icons/128x128@2x.png
       - desktop/icons/icon.ico
     cmds:
-      - ./scripts/gen-icons.sh desktop
+      - mise exec -- ./scripts/gen-icons.sh desktop
 
   apple-icon:
     desc: Generate the native app icon from the project icon
@@ -201,7 +201,7 @@ tasks:
     generates:
       - apple/Lurker/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x.png
     cmds:
-      - ./scripts/generate-apple-icon.sh
+      - mise exec -- ./scripts/generate-apple-icon.sh
 
   test-apple:
     desc: Run native macOS unit tests

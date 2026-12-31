@@ -4,6 +4,8 @@
 # pnpm's major must match pnpm/action-setup `version:` in
 # .github/workflows/ci.yml and `npm install -g pnpm@…` in the Dockerfile.
 [tools]
+"conda:librsvg" = "2.62.4"
+imagemagick = "7.1.2_31"
 pnpm = "12"
 rust = "latest"
 swiftformat = "0.63.0"

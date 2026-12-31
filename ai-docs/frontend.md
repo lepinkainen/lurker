@@ -68,7 +68,8 @@ the nav becomes a horizontal tab strip (`mobile.css`).
 `web/public/favicon.svg` is the single source of truth for every app icon in the repo. Nothing
 else is drawn by hand, and no raster is a source for another raster.
 
-`scripts/gen-icons.sh` renders it with `rsvg-convert` and ImageMagick. After editing the SVG,
+`scripts/gen-icons.sh` renders it with `rsvg-convert` and ImageMagick, both pinned in `mise.toml`
+(`mise install` provides them; the tasks call them through `mise exec`). After editing the SVG,
 run `task icons` and commit the updated raster images alongside it:
 
 | Task | Produces | Runs from |
