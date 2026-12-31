@@ -51,8 +51,9 @@ Do not add public-internet deployment assumptions or app-level auth unless the u
 
 ### Network/storage model
 
-- `config.yaml` is bootstrap-only seed input, not runtime source of truth after startup
-- runtime network definitions are managed through the API and stored in `control.db`
+- `config.yaml` is the source of truth at boot: every startup overwrites network connection fields and `disabled` in `control.db` from YAML
+- networks absent from `config.yaml` are marked disabled at boot, not deleted
+- networks can be added or edited through the API, but those changes are ephemeral and revert on restart; see `ai-docs/ARCHITECTURE.md`
 - per-network history lives in one SQLite DB per network under `data/`
 - network names are expected to be stable after creation
 - rename behavior is conservative/manual; avoid introducing casual rename flows unless requested
@@ -94,7 +95,7 @@ task down
 ## File/directory map
 
 - `main.go` — backend entrypoint
-- `config.go` / `config.yaml` — bootstrap config handling
+- `config.go` / `config.yaml` — config loading; defines networks at every boot
 - `version.go` — version/build metadata
 - `web/` — frontend source and package metadata
 - `data/` — runtime SQLite data (ignored in git)
